@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "Please cite this software and the relevant methodological papers listed in CITATION.cff and CREDITS.md."
+title: "BG42 Integration: Basal ganglia and thalamic network analysis in MATLAB"
+authors:
+  - family-names: He
+    given-names: Xiaosong
+version: "1.0.0"
+date-released: "2026-12-14"
+type: software
+license: MIT
+repository-code: https://github.com/xiaosonghe/bg42-integration
+abstract: >-
+  MATLAB tools for within-hemisphere network analysis of ordered basal ganglia
+  and thalamic parcel time series. The software estimates community co-assignment
+  and between-region integration. Development was supported by the National
+  Natural Science Foundation of China (grant 82271491).
+keywords:
+  - neuroscience
+  - functional connectivity
+  - community detection
+  - basal ganglia
+  - thalamus
+  - MATLAB
+references:
+  - type: article
+    title: "Disrupted basal ganglia–thalamocortical loops in focal to bilateral tonic-clonic seizures"
+    authors:
+      - {family-names: He, given-names: Xiaosong}
+      - {family-names: Chaitanya, given-names: Ganne}
+      - {family-names: Asma, given-names: Burcu}
+      - {family-names: Caciagli, given-names: Lorenzo}
+      - {family-names: Bassett, given-names: Danielle S.}
+      - {family-names: Tracy, given-names: Joseph I.}
+      - {family-names: Sperling, given-names: Michael R.}
+    journal: Brain
+    year: 2020
+    volume: 143
+    issue: 1
+    start: 175
+    end: 190
+    doi: 10.1093/brain/awz361
